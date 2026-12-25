@@ -1,7 +1,7 @@
 # My Digital Literacy & AI Portfolio
 
 ## About me
-I am Sok Visal, a first-year Computer Science (Data science and AI) student at CADT in Cambodia.
+I am Sok Visal, a first-year Computer Science (Data science and AI) student at CADT in Cambodia. I am interested in coding and the study about tech.
 
 ## What I learned
 - How to verify AI output by opening primary sources instead of trusting fluent text
